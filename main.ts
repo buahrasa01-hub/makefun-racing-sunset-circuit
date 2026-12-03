@@ -30,4 +30,4 @@ try {
 }
 
 const dossier = await buildDossier(outputDirectory, caps);
-await writeFile(join(outputDirectory, 'dossier.json'), `${JSON.stringify(dossier, null, 2)}\n`);
+await writeFile(join(outputDirectory, 'dossier.json'), dossier);
